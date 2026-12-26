@@ -19,6 +19,12 @@ This project turns sales data into an interactive report for reviewing headline 
 
 For a longer description of the report's intended analysis, see [Dashboard Overview](docs/DASHBOARD_OVERVIEW.md).
 
+## Project Achievements
+
+- Consolidated revenue, quantity, product, country, and time-based views into a single Power BI report.
+- Applied Power Query and DAX as part of a business intelligence and data storytelling project.
+- Documented the report's analysis areas and intended business use cases for reviewers.
+
 ## Technology
 
 - Microsoft Power BI Desktop
