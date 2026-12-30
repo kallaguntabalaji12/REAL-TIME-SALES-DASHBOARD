@@ -8,6 +8,13 @@
 
 A polished business intelligence dashboard designed to monitor sales performance in real time and highlight growth opportunities across product lines, countries, and periods.
 
+## Project Status
+
+- **Type:** Interactive Power BI portfolio project
+- **Data source:** Sales dataset processed in Power BI
+- **Current focus:** Executive KPI reporting and sales trend analysis
+- **Best for:** Demonstrating dashboard design, DAX calculations, and business storytelling
+
 ## Executive Summary
 
 This project provides a modern, decision-oriented view of sales performance using Power BI. It combines core revenue metrics, product trends, regional performance, and time-based analysis to help stakeholders evaluate business health and identify where action is needed.
